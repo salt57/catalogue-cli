@@ -1,0 +1,6 @@
+click>=8.0
+tqdm>=4.60
+GitPython>=3.1
+librosa>=0.9.0
+soundfile>=0.10.0
+webrtcvad>=2.0.10

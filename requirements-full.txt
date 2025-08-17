@@ -1,0 +1,23 @@
+# Core dependencies
+click>=8.0
+tqdm>=4.60
+GitPython>=3.1
+librosa>=0.9.0
+soundfile>=0.10.0
+webrtcvad>=2.0.10
+numpy>=1.21.0,<2.0
+
+# Whisper extra
+whisperx==3.2.0
+faster-whisper>=1.0.0
+ctranslate2>=4.4.0
+torchaudio>=2.0.0
+pyannote.audio==3.1.1
+
+# Inverse norm extra  
+transformers>=4.0.0
+torch>=1.10.0
+
+# Test extra
+pytest>=6.0
+pytest-cov>=2.0
